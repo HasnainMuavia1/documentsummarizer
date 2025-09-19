@@ -1,0 +1,32 @@
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --border-color: rgba(255, 255, 255, 0.12);
+}
+
+* { font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+
+.glass-bg {
+  backdrop-filter: saturate(140%) blur(10px);
+  background: var(--glass-bg);
+}
+
+.card { border-color: var(--border-color); }
+
+.gradient-1 { background: linear-gradient(135deg, rgba(30,30,30,.6), rgba(25,25,60,.4)); }
+.gradient-2 { background: linear-gradient(135deg, rgba(30,30,30,.6), rgba(25,60,25,.35)); }
+.gradient-3 { background: linear-gradient(135deg, rgba(30,30,30,.6), rgba(60,25,25,.35)); }
+
+.prose { white-space: pre-wrap; }
+
+#answers .answer {
+  border-left: 3px solid rgba(0, 123, 255, .6);
+  padding-left: .75rem;
+}
+
+/* Light mode override */
+html[data-bs-theme='light'] {
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --border-color: rgba(0, 0, 0, 0.08);
+}
+
+
